@@ -1,0 +1,6 @@
+com/bajaj/qualifier/dto/GenerateWebhookRequest.class
+com/bajaj/qualifier/config/RestTemplateConfig.class
+com/bajaj/qualifier/dto/GenerateWebhookResponse.class
+com/bajaj/qualifier/model/AssignmentResult.class
+com/bajaj/qualifier/QualifierService.class
+com/bajaj/qualifier/BajajQualifierJavaApplication.class
